@@ -1,0 +1,70 @@
+# Copyright (C) 2026 Reneê Cruz
+# SPDX-License-Identifier: AGPL-3.0-only
+# See LICENSE for the complete license text.
+
+# Environment files: .env.example is the safe committed template.
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.env
+
+# Credentials and private key material.
+secrets/
+**/secrets/
+credentials.json
+**/credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Machine-local configuration and private asset catalogues.
+*.local
+*.local.*
+assets.json
+**/assets.json
+local-data/
+**/local-data/
+
+# Python/build/test caches.
+.venv/
+venv/
+**/.venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+**/*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+
+# Run data, logs, databases, and rendered media.
+outputs/
+runs/
+**/outputs/
+**/runs/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.tmp
+*.mp3
+*.wav
+*.mp4
+*.srt
+*.mov
+*.mkv
+*.webm
